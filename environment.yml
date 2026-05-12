@@ -1,0 +1,19 @@
+name: hs_runners
+channels:
+  - conda-forge
+dependencies:
+  - python=3.10
+  - pip
+  - ipython
+  - jupyterlab
+  - matplotlib
+  - notebook
+  - numpy
+  - pandas
+  - scikit-learn
+  - ruff
+  - selenium
+  - mysql.connector
+  - pip:
+    - python-dotenv
+    - -e .
