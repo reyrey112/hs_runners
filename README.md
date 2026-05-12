@@ -178,7 +178,7 @@ The scraper will initialize the database tables if they don't exist, check the t
 
 **Why a timetable instead of just re-scraping everything?** Historical season data is immutable. A 2022 ranking won't change. The timetable lets the pipeline behave like an incremental ETL pipeline: Only the current season gets refreshed while everything else doesn't have to be. This reduces a full  scrape runtime from days to a manageable weekly update.
 
-**Why PowerBI over a Python dashboard?** The audience for this analysis is athletes themselves, not engineers. PowerBI's drag-and-drop filtering and shareable reports fit that use case better than a Streamlit or Dash app would.
+**Why PowerBI over a Python dashboard?** The audience for this analysis is athletes themselves, not engineers. PowerBI's intuitive drag-and-drop filtering and shareable reports fit that use case.
 
 ---
 
